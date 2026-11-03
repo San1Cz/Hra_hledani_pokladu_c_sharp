@@ -1,0 +1,14 @@
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\bin\Debug\net10.0\Třídy.exe
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\bin\Debug\net10.0\Třídy.deps.json
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\bin\Debug\net10.0\Třídy.runtimeconfig.json
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\bin\Debug\net10.0\Třídy.dll
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\bin\Debug\net10.0\Třídy.pdb
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\Třídy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\Třídy.AssemblyInfoInputs.cache
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\Třídy.AssemblyInfo.cs
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\Třídy.csproj.CoreCompileInputs.cache
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\Třídy.dll
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\refint\Třídy.dll
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\Třídy.pdb
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\Třídy.genruntimeconfig.cache
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\ref\Třídy.dll
