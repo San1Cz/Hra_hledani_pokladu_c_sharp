@@ -12,3 +12,4 @@ C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\refint\Tř�
 C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\Třídy.pdb
 C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\Třídy.genruntimeconfig.cache
 C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\ref\Třídy.dll
+C:\Users\petr.matejka\source\repos\Třídy\Třídy\obj\Debug\net10.0\Třídy.sourcelink.json

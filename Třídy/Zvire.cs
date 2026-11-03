@@ -32,4 +32,9 @@ public class Zvire
             return true;
         }
     }
+
+    public void setBarva(string barva)
+    {
+        this.barva = barva;
+    }
 }
