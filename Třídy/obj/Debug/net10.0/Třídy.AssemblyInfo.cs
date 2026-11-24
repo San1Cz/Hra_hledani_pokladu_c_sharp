@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Třídy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+32f5ab8acb61ed8bb1baa15385aa29b580cd3bac")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7097004c36fb1d8716dfdd09fd4a07fadac2b265")]
 [assembly: System.Reflection.AssemblyProductAttribute("Třídy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Třídy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
