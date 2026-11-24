@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\petr.matejka\\source\\repos\\Třídy\\Třídy\\Třídy.csproj",
+      "projectUniqueName": "C:\\Users\\petr.matejka\\RiderProjects\\Tridy_C_sharp\\Třídy\\Třídy.csproj",
       "projectName": "Třídy",
-      "projectPath": "C:\\Users\\petr.matejka\\source\\repos\\Třídy\\Třídy\\Třídy.csproj",
+      "projectPath": "C:\\Users\\petr.matejka\\RiderProjects\\Tridy_C_sharp\\Třídy\\Třídy.csproj",
       "packagesPath": "C:\\Users\\petr.matejka\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\petr.matejka\\source\\repos\\Třídy\\Třídy\\obj\\",
+      "outputPath": "C:\\Users\\petr.matejka\\RiderProjects\\Tridy_C_sharp\\Třídy\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -72,7 +72,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Users\\petr.matejka\\.dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

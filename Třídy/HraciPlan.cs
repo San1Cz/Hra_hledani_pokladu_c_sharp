@@ -17,18 +17,19 @@ public class HraciPlan
             case 1:
                 pocetPokladu = 1;
                 hraciDeska = new char[10];
+                jeZdePoklad = new bool[hraciDeska.Length];
                
                 
                 break;
             case 2:
                 pocetPokladu = 3;
-                hraciDeska = new char[25];
-               
+                hraciDeska = new char[15];
+                jeZdePoklad = new bool[hraciDeska.Length];
                 break;
             case 3:
                 pocetPokladu = 5;
                 hraciDeska = new char[50];
-                
+                jeZdePoklad = new bool[hraciDeska.Length];
                 break;
                
         }
@@ -36,12 +37,40 @@ public class HraciPlan
         for (int i = 0; i < hraciDeska.Length; i++)
         {
             hraciDeska[i] = '.';
+            jeZdePoklad[i] = false;
         }
+        Random rand = new Random();
         for (int i = 0; i < pocetPokladu; i++)
         {
-            Random rand = new Random();
-           int nahodne = rand.Next(0, hraciDeska.Length);
-           hraciDeska[nahodne] = 'p';
+            
+           int nahodne = rand.Next(0, jeZdePoklad.Length);
+           jeZdePoklad[nahodne] = true;
+        }
+
+       
+    }
+
+    public void vypisPlan()
+    {
+        for (int i = 0; i < hraciDeska.Length; i++)
+        {
+            Console.Write(hraciDeska[i]);
+            
+        }
+
+        Console.WriteLine();
+        for (int i = 0; i < jeZdePoklad.Length; i++)
+        {
+            Console.Write(jeZdePoklad[i]);
+        }
+    }
+
+    public void kopat(int index)
+    {
+        if (jeZdePoklad[index])
+        {
+            Console.WriteLine("správně, je zde poklad");
+            hraciDeska[index] = 'p';
         }
     }
 }
