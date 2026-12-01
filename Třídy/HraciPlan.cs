@@ -63,11 +63,31 @@ public class HraciPlan
         }
 
         Console.WriteLine();
-       
+    }
+    public void VypisPlanDebug()
+    {
+        for (int i = 0; i < hraciDeska.Length; i++)
+        {
+            Console.Write(hraciDeska[i]);
+            
+        }
+
+        Console.WriteLine();
+        for (int i = 0; i < jeZdePoklad.Length; i++)
+        {
+            Console.Write(jeZdePoklad[i]);
+        }
+
+        Console.WriteLine();
     }
 
     public bool KopatPoklad(int index)
     {
+        if (hraciDeska[index - 1] != '.')
+        {
+            Console.WriteLine("Na tomto místě už jsi kopal!");
+            return false;
+        }
         if (jeZdePoklad[index-1])
         {
             Console.WriteLine("správně, je zde poklad");
@@ -81,5 +101,6 @@ public class HraciPlan
             hraciDeska[index - 1] = '*';
             return false;
         }
+        
     }
 }

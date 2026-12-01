@@ -6,9 +6,10 @@ class Program
     {
         HraciPlan plan = new HraciPlan(2);
         int pocetNalezenychPokladu = 0;
+        int score = 0;
             while (pocetNalezenychPokladu != plan.pocetPokladu && plan.pokusy !=0)
             {
-                plan.VypisPlan();
+                plan.VypisPlanDebug();
                 Console.WriteLine();
                 Console.WriteLine("Napiš, kde si myslíš, že je poklad");
                 int index = int.Parse(Console.ReadLine());
@@ -16,23 +17,23 @@ class Program
                 if (plan.KopatPoklad(index))
                 {
                     pocetNalezenychPokladu++;
+                    score+=10;
                 }
-                else
-                {
-                    plan.pokusy--; 
-                    Console.WriteLine("Zbývající pokusy " + plan.pokusy);
-                }
+               
+                plan.pokusy--;
+                Console.WriteLine("Zbývající pokusy " + plan.pokusy);
                 
                
             }
 
             if (plan.pokusy > 0 && pocetNalezenychPokladu == plan.pocetPokladu)
             {
-                Console.WriteLine("Vyhráli jste!");
+                score += plan.pokusy;
+                Console.WriteLine("Vyhráli jste!" + "\nSkóre: " + score);
             }
             else
             {
-                Console.WriteLine("Prohráli jste");
+                Console.WriteLine("Prohráli jste" + "\nSkóre: " +score);
             }
             
         
