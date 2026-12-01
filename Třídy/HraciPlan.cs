@@ -2,10 +2,11 @@
 
 public class HraciPlan
 {
-    private int pocetPokladu;
+    public int pocetPokladu;
     private char[] hraciDeska;
     private int obtiznost;
     private bool[] jeZdePoklad;
+    public int pokusy;
 
     public HraciPlan( int obtiznost)
     { 
@@ -18,6 +19,7 @@ public class HraciPlan
                 pocetPokladu = 1;
                 hraciDeska = new char[10];
                 jeZdePoklad = new bool[hraciDeska.Length];
+                pokusy = 3;
                
                 
                 break;
@@ -25,11 +27,13 @@ public class HraciPlan
                 pocetPokladu = 3;
                 hraciDeska = new char[15];
                 jeZdePoklad = new bool[hraciDeska.Length];
+                pokusy = 5;
                 break;
             case 3:
                 pocetPokladu = 5;
                 hraciDeska = new char[50];
                 jeZdePoklad = new bool[hraciDeska.Length];
+                pokusy = 10;
                 break;
                
         }
@@ -50,7 +54,7 @@ public class HraciPlan
        
     }
 
-    public void vypisPlan()
+    public void VypisPlan()
     {
         for (int i = 0; i < hraciDeska.Length; i++)
         {
@@ -59,18 +63,23 @@ public class HraciPlan
         }
 
         Console.WriteLine();
-        for (int i = 0; i < jeZdePoklad.Length; i++)
-        {
-            Console.Write(jeZdePoklad[i]);
-        }
+       
     }
 
-    public void kopat(int index)
+    public bool KopatPoklad(int index)
     {
-        if (jeZdePoklad[index])
+        if (jeZdePoklad[index-1])
         {
             Console.WriteLine("správně, je zde poklad");
-            hraciDeska[index] = 'p';
+            hraciDeska[index-1] = 'X';
+            jeZdePoklad[index-1] = false;
+            return true;
+        }
+        else
+        {
+            Console.WriteLine("Poklad zde není");
+            hraciDeska[index - 1] = '*';
+            return false;
         }
     }
 }
