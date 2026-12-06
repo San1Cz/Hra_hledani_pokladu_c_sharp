@@ -9,7 +9,7 @@ class Program
         int score = 0;
             while (pocetNalezenychPokladu != plan.pocetPokladu && plan.pokusy !=0)
             {
-                plan.VypisPlanDebug();
+                plan.VypisPlan();
                 Console.WriteLine();
                 Console.WriteLine("Napiš, kde si myslíš, že je poklad");
                 int index = int.Parse(Console.ReadLine());
